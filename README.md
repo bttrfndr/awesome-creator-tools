@@ -16,6 +16,7 @@ Content creation spans video, audio, and written formats across many platforms. 
 
 ## Analytics
 
+- [Bluesky Wrap 2026](https://theblue.social/tools/bluesky-wrap-2026) - Year-to-date recap of a connected Bluesky account's top posts, most used hashtag, emojis and posting archetype, free after email sign-in.
 - [Google Analytics](https://analytics.google.com) - Free web analytics platform, commonly used by creators with their own blogs or websites.
 - [Later Analytics](https://later.com) - Social media analytics and scheduling with performance tracking across Instagram, TikTok, and Pinterest.
 - [Social Blade](https://socialblade.com) - Tracks public statistics and growth trends for YouTube, Twitch, Instagram, and other platforms.

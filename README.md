@@ -40,6 +40,7 @@ Content creation spans video, audio, and written formats across many platforms. 
 - [HandBrake](https://handbrake.fr) - Free, open-source tool for converting and compressing video files.
 - [OrkasVideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio) - Local-first toolkit for agent-driven video composition, editing, transcription, and captions.
 - [Shotcut](https://shotcut.org) - Free, open-source cross-platform video editor.
+- [SRT shot-change distance audit](https://kit.chcbz.net/tools/srt-shot-edge-distance/) - Free browser tool that flags subtitle cue boundaries near supplied cut times on the same elapsed timeline without uploading or retiming the subtitles.
 
 ## Content Planning
 

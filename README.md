@@ -22,6 +22,7 @@ Content creation spans video, audio, and written formats across many platforms. 
 - [Streamlabs Analytics](https://streamlabs.com) - Analytics and dashboard tools for live streamers on Twitch and YouTube.
 - [TubeBuddy](https://www.tubebuddy.com) - Browser extension offering YouTube channel management, keyword research, A/B testing, and performance analytics.
 - [vidIQ](https://vidiq.com) - Browser extension and dashboard providing YouTube channel analytics, keyword scoring, and competitor tracking.
+- [Youtube Advanced Suite](https://github.com/nicklaunches/youtube-advanced-suite) - Open-source, unofficial tool that captures your own YouTube Studio analytics into a local database and dashboard, with CSV export and an MCP server for AI agents.
 
 ## SEO
 

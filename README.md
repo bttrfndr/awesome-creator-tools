@@ -28,6 +28,7 @@ Content creation spans video, audio, and written formats across many platforms. 
 - [Ahrefs](https://ahrefs.com) - SEO toolset for keyword research, backlink analysis, and content gap analysis, usable for blog and video metadata.
 - [AnswerThePublic](https://answerthepublic.com) - Visualizes common search questions and phrases around a given topic or keyword.
 - [Google Keyword Planner](https://ads.google.com/home/tools/keyword-planner/) - Free keyword research tool from Google Ads, useful for search-volume estimates.
+- [Meta Tag Preview](https://radarmakers.com/tools/meta-tag-preview) - Checks a page's canonical URL, title, description and robots tags and previews draft search metadata.
 - [Ubersuggest](https://neilpatel.com/ubersuggest/) - Keyword and content idea generator with basic SEO metrics.
 
 ## Video Editing

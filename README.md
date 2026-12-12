@@ -48,6 +48,7 @@ Content creation spans video, audio, and written formats across many platforms. 
 - [Milanote](https://milanote.com) - Visual board tool for organizing ideas, scripts, and mood boards.
 - [Notion](https://www.notion.so) - Flexible workspace commonly used by creators for content calendars and script drafting.
 - [Trello](https://trello.com) - Kanban-style board tool used for planning content pipelines and production stages.
+- [YapCam](https://yapcam.cc/script-templates) - Free talking-to-camera script templates that open in a teleprompter which scrolls with your voice in the browser or on iPhone.
 
 ## Community Tools
 

@@ -44,6 +44,7 @@ Content creation spans video, audio, and written formats across many platforms. 
 ## Content Planning
 
 - [Airtable](https://airtable.com) - Spreadsheet-database hybrid used for tracking content ideas, sponsorships, and publishing schedules.
+- [Best IG Captions Hashtag Generator](https://bestigcaptions.com/instagram-hashtag-generator/) - Build relevant Instagram hashtag sets by topic, mood and occasion.
 - [Google Calendar](https://calendar.google.com) - Widely used for scheduling recording, editing, and publishing deadlines.
 - [Milanote](https://milanote.com) - Visual board tool for organizing ideas, scripts, and mood boards.
 - [Notion](https://www.notion.so) - Flexible workspace commonly used by creators for content calendars and script drafting.

@@ -28,6 +28,8 @@ Content creation spans video, audio, and written formats across many platforms. 
 - [Ahrefs](https://ahrefs.com) - SEO toolset for keyword research, backlink analysis, and content gap analysis, usable for blog and video metadata.
 - [AnswerThePublic](https://answerthepublic.com) - Visualizes common search questions and phrases around a given topic or keyword.
 - [Google Keyword Planner](https://ads.google.com/home/tools/keyword-planner/) - Free keyword research tool from Google Ads, useful for search-volume estimates.
+- [Publishr](https://github.com/CancelYourSaas/publishr-mcp) - MCP server that writes, scores, and publishes SEO articles to WordPress, Ghost, Notion, Shopify, HubSpot, or a webhook.
+- [SEO MCP](https://github.com/CancelYourSaas/seo-mcp) - MCP server for Google Search Console, GA4, Bing Webmaster, IndexNow, site crawling, and AI-readiness and AI-visibility checks.
 - [Ubersuggest](https://neilpatel.com/ubersuggest/) - Keyword and content idea generator with basic SEO metrics.
 
 ## Video Editing
@@ -38,6 +40,7 @@ Content creation spans video, audio, and written formats across many platforms. 
 - [DaVinci Resolve](https://www.blackmagicdesign.com/products/davinciresolve) - Free, professional-grade video editing and color-grading software.
 - [Descript](https://www.descript.com) - Editor that lets you edit video and audio by editing a text transcript.
 - [HandBrake](https://handbrake.fr) - Free, open-source tool for converting and compressing video files.
+- [Hookcut](https://github.com/CancelYourSaas/hookcut-mcp) - MCP server that turns long videos into branded, captioned vertical shorts, with the AI choosing the moments.
 - [OrkasVideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio) - Local-first toolkit for agent-driven video composition, editing, transcription, and captions.
 - [Shotcut](https://shotcut.org) - Free, open-source cross-platform video editor.
 

@@ -40,6 +40,7 @@ Content creation spans video, audio, and written formats across many platforms. 
 - [HandBrake](https://handbrake.fr) - Free, open-source tool for converting and compressing video files.
 - [OrkasVideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio) - Local-first toolkit for agent-driven video composition, editing, transcription, and captions.
 - [Shotcut](https://shotcut.org) - Free, open-source cross-platform video editor.
+- [aiclip](https://clippingaifree.com/) - Free browser-local long-video clipper for turning recordings into 9:16 Shorts, Reels, and TikTok clips with zero uploads and no watermark.
 
 ## Content Planning
 

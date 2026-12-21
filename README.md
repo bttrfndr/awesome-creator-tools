@@ -16,6 +16,7 @@ Content creation spans video, audio, and written formats across many platforms. 
 
 ## Analytics
 
+- [B2B Sponsorship Index](https://b2binfluencer.marketing/research/sponsorship-index/) - Tracks monthly brand appearances across newsletters, podcasts, and social posts, including affiliate and partner mentions.
 - [Google Analytics](https://analytics.google.com) - Free web analytics platform, commonly used by creators with their own blogs or websites.
 - [Later Analytics](https://later.com) - Social media analytics and scheduling with performance tracking across Instagram, TikTok, and Pinterest.
 - [Social Blade](https://socialblade.com) - Tracks public statistics and growth trends for YouTube, Twitch, Instagram, and other platforms.

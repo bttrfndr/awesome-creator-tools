@@ -40,6 +40,7 @@ Content creation spans video, audio, and written formats across many platforms. 
 - [HandBrake](https://handbrake.fr) - Free, open-source tool for converting and compressing video files.
 - [OrkasVideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio) - Local-first toolkit for agent-driven video composition, editing, transcription, and captions.
 - [Shotcut](https://shotcut.org) - Free, open-source cross-platform video editor.
+- [Vireeli](https://vireeli.com) - Paid web editor that captions talking-head videos, cuts pauses, and adds zooms for vertical clips.
 
 ## Content Planning
 

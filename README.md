@@ -35,10 +35,12 @@ Content creation spans video, audio, and written formats across many platforms. 
 - [Adobe Premiere Pro](https://www.adobe.com/products/premiere.html) - Industry-standard subscription-based video editing software.
 - [CapCut](https://www.capcut.com) - Free cross-platform video editor popular for short-form vertical video.
 - [ClipsPal](https://www.clipspal.com/) - Cuts failed takes and pauses from recordings and exports captioned vertical clips.
+- [DanceLogo](https://dancelogo.com/) - Animates logos for video intros and loops in a browser, with free previews and paid downloads.
 - [DaVinci Resolve](https://www.blackmagicdesign.com/products/davinciresolve) - Free, professional-grade video editing and color-grading software.
 - [Descript](https://www.descript.com) - Editor that lets you edit video and audio by editing a text transcript.
 - [HandBrake](https://handbrake.fr) - Free, open-source tool for converting and compressing video files.
 - [OrkasVideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio) - Local-first toolkit for agent-driven video composition, editing, transcription, and captions.
+- [RenderLion](https://renderlion.com/) - Turns a webpage or script into a narrated video with editable scenes and voiceover text.
 - [Shotcut](https://shotcut.org) - Free, open-source cross-platform video editor.
 
 ## Content Planning

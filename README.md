@@ -39,6 +39,7 @@ Content creation spans video, audio, and written formats across many platforms. 
 - [Descript](https://www.descript.com) - Editor that lets you edit video and audio by editing a text transcript.
 - [HandBrake](https://handbrake.fr) - Free, open-source tool for converting and compressing video files.
 - [OrkasVideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio) - Local-first toolkit for agent-driven video composition, editing, transcription, and captions.
+- [ScriptCut](https://scriptcut.io/?utm_source=gh-bttrfndr-creator-tools&utm_medium=referral&utm_campaign=directories&utm_content=gh-bttrfndr-creator-tools) - Lets producers arrange interview quotes into a paper edit and share a timecoded cut sheet with an editor.
 - [Shotcut](https://shotcut.org) - Free, open-source cross-platform video editor.
 
 ## Content Planning

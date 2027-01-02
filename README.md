@@ -47,6 +47,7 @@ Content creation spans video, audio, and written formats across many platforms. 
 - [Google Calendar](https://calendar.google.com) - Widely used for scheduling recording, editing, and publishing deadlines.
 - [Milanote](https://milanote.com) - Visual board tool for organizing ideas, scripts, and mood boards.
 - [Notion](https://www.notion.so) - Flexible workspace commonly used by creators for content calendars and script drafting.
+- [PulsePost](https://nindzia.com) - Schedules and publishes social media posts across multiple social networks from one calendar for creators and agencies.
 - [Trello](https://trello.com) - Kanban-style board tool used for planning content pipelines and production stages.
 
 ## Community Tools
